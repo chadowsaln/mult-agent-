@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "team-hub": {
+      "command": "node",
+      "args": ["/home/shadow/mult-agent-/src/server.js"],
+      "env": {
+        "TEAM_HUB_STATE_FILE": "/home/shadow/mcp-team-hub/team_state.json"
+      }
+    }
+  }
+}

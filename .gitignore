@@ -1,0 +1,6 @@
+node_modules/
+team_state*.json
+team_state*.json.lock
+team_state*.json.*.tmp
+.team-hub/
+.DS_Store
